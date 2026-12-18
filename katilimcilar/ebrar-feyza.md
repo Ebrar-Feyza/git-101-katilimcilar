@@ -1,5 +1,6 @@
-# Ebrar Feyza 
+# Ebrar Feyza
 
-**Bölüm / Sınıf:** Bilgisayar Mühendisliği/ ...
-**GitHub:** @EbrarFeyzaaaa
-**Kısa Not:** İlk Pull Request'im 
+**bölüm / sınıf : ** Bilgisayar müh 2 
+**github:** @EbrarFeyzaaaa
+**kısa not:** 
+ilk pull request'im 
